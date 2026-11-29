@@ -22,8 +22,7 @@
    "url": "https://dl.ndl.go.jp/pid/993386"
   }
  ],
- "status": "下校正済み",
- "proofread_at": "2026-11-29",
+ "status": "未校正（NDL 全文 OCR のまま。ルビ・柱・誤認識を含む）",
  "license": {
   "text": "CC0 1.0"
  },
@@ -11160,7 +11159,7 @@
   "poems": 954,
   "editions": 1,
   "updated": "2026-11-29",
-  "updated_at": "2026-11-29T19:53:35+09:00",
+  "updated_at": "2026-11-29T20:23:12+09:00",
   "yaku": 35
  }
 }
